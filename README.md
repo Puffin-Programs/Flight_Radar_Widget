@@ -23,7 +23,7 @@ Displays a real-time PPI (Plan Position Indicator) radar sweep showing aircraft 
 
 ```bash
 # Clone the repository
-git clone https://github.com/puffinprograms/flight-radar-widget.git
+git clone https://github.com/Puffin-Programs/flight-radar-widget.git
 cd flight-radar-widget/flutter_app
 
 # Generate platform runner (first time only — choose your platform)
