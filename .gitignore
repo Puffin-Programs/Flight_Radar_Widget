@@ -1,0 +1,32 @@
+# Flutter / Dart
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/pubspec.lock
+
+# Platform runners (generated per-machine — not committed)
+flutter_app/macos/
+flutter_app/linux/
+flutter_app/windows/
+flutter_app/ios/
+flutter_app/android/
+flutter_app/web/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Credentials — never commit these
+*.env
+secrets.json
+credentials.json
+
+# Blog post (optional — remove this line if you want it in the repo)
+BLOG_POST.md

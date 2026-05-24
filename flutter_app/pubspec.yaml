@@ -1,0 +1,23 @@
+name: flight_radar_widget
+description: Desktop flight radar widget – macOS/Windows/Linux
+version: 0.1.0
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  window_manager: ^0.3.8
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  geolocator: ^11.0.0
+  url_launcher: ^6.2.5
+  provider: ^6.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+flutter:
+  uses-material-design: true
